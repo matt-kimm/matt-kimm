@@ -6,7 +6,7 @@ I develop software suites for real-time geophysical monitoring and processing co
 
 ---
 
-### 🛠 Technical Skills
+## 🛠 Technical Skills
 
 | Category | Technologies & Tools |
 | :--- | :--- |
@@ -18,7 +18,7 @@ I develop software suites for real-time geophysical monitoring and processing co
 
 ---
 
-### 🔬 Research & Professional Experience
+## 🔬 Research & Professional Experience
 
 #### **Junior Research Assistant**
 **Institute of Computational Mathematics and Mathematical Geophysics SB RAS** | *Oct 2025 - Present*
