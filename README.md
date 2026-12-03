@@ -20,7 +20,7 @@ I develop software suites for real-time geophysical monitoring and processing co
 **Institute of Computational Mathematics and Mathematical Geophysics SB RAS** | *Oct 2025 – Present*
 * Contributed to the development of the **Digital Platform for Complex Geophysical Monitoring** of the Baikal Natural Territory ([https://izk.sscc.ru/](https://izk.sscc.ru/)) — an interactive web system built with **Streamlit** for integrating, visualizing, and analyzing multi-polygon geodynamic and seismic data.
 * Engineered automated software pipelines and a computational framework for real-time geophysical monitoring of the **Baikal Rift System**.
-* Implemented Machine Learning models (`Scikit-learn`, `XGBoost`) for the binary classification and analysis of ambient seismic noise variations in the **0.8–2.4 Hz** frequency range.
+* Implemented Machine Learning models (`Scikit-learn`, `XGBoost`) for the binary classification and analysis of ambient seismic noise variations in the **0.8–2.4 Hz** frequency range - published in Automatic Documentation and Mathematical Linguistics (2025). DOI:10.3103/S000510552570116X
 * Processed long-term continuous seismological time-series data to detect preparation phases of active tectonic events in collaboration with the Institute of the Earth's Crust SB RAS.
 
 #### **Software Developer (Geophysical Tools)**
