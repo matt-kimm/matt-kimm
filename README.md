@@ -14,7 +14,7 @@ I develop software suites for real-time geophysical monitoring and processing co
 | **Geophysical Tools** | `ObsPy` · `SegYIO` · `LasIO` · `OpendTect Py` · `Petrel` · `Surfer` |
 | **Data Science & ML** | `TensorFlow` · `PyTorch` · `Scikit-learn` · `XGBoost` · `NumPy` · `SciPy` · `Pandas` |
 | **Tools & Environment** | `.NET` · `Avalonia` · `Git` · `Docker` · `FastAPI` · `Nginx` · `PostgreSQL` · `PostGIS` · `Redis` · `RustFS` · `Streamlit` |
-| **Domain Expertise** | Ambient seismic noise interferometry, Automated trace filtering, Microearthquake monitoring, Introductory petroleum systems modeling |
+| **Domain Expertise** | Ambient seismic noise interferometry, Automated trace filtering, Microearthquake monitoring |
 
 ---
 
