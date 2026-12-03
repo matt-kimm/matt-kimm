@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm a Geophysics & IT Researcher
 
-<!--
-**matt-kimm/matt-kimm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computational Seismology • Machine Learning • Automated Data Pipelines**
 
-Here are some ideas to get you started:
+I develop software suites for real-time geophysical monitoring and processing continuous seismic time-series. My work focuses on integrating domain-specific libraries (`ObsPy`, `SegYIO`) with modern ML frameworks to extract actionable insights from ambient noise and seismic wavefields.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack & Domain Tools
+
+* **Geophysics & DSP:** ObsPy, SegYIO, Digital Signal Processing (DSP), Seismic Time-Series Analysis
+* **Machine Learning:** Scikit-learn, XGBoost, Binary Classification, Anomaly Detection
+* **Development & Web:** Python, Streamlit, C#, Automated Data Pipelines, Git
+
+---
+
+### 🔬 Research & Professional Experience
+
+#### **Junior Research Assistant**
+**Institute of Computational Mathematics and Mathematical Geophysics SB RAS** | *Oct 2025 – Present*
+* Contributed to the development of the **Digital Platform for Complex Geophysical Monitoring** of the Baikal Natural Territory ([https://izk.sscc.ru/](https://izk.sscc.ru/)) — an interactive web system built with **Streamlit** for integrating, visualizing, and analyzing multi-polygon geodynamic and seismic data.
+* Engineered automated software pipelines and a computational framework for real-time geophysical monitoring of the **Baikal Rift System**.
+* Implemented Machine Learning models (`Scikit-learn`, `XGBoost`) for the binary classification and analysis of ambient seismic noise variations in the **0.8–2.4 Hz** frequency range.
+* Processed long-term continuous seismological time-series data to detect preparation phases of active tectonic events in collaboration with the Institute of the Earth's Crust SB RAS.
+
+#### **Software Developer (Geophysical Tools)**
+**Research & Open-Source Project** | *2025*
+* Designed and engineered an automated seismic trace filtering system written in **C#**.
+* Implemented digital signal processing (DSP) algorithms to effectively remove noise and improve the signal-to-noise ratio (SNR) in raw seismic records.
+* Managed version control and codebase architecture via Git.
