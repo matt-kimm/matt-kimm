@@ -1,6 +1,6 @@
 # Hi there 👋 I'm a Geophysics & IT Researcher
 
-### **Computational Seismology • Machine Learning • Automated Data Pipelines**
+
 
 I develop software suites for real-time geophysical monitoring and processing continuous seismic time-series. My work focuses on integrating domain-specific libraries with modern ML frameworks to extract actionable insights from ambient noise and seismic wavefields.
 
